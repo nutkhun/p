@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - StoryWork</title>
+    <link rel="stylesheet" href="css/a24-style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="img/favicon.png">
+</head>
+<body class="admin-body">
+    <!-- Admin Navigation -->
+    <nav class="admin-navbar">
+        <div class="admin-navbar-container">
+            <a href="admin-dashboard.html" class="admin-logo">STORYWORK <span>ADMIN</span></a>
+            <div class="admin-user-info">
+                <img src="img/about/profile.jpg" alt="Admin" class="admin-user-image">
+                <div class="admin-user-details">
+                    <span class="admin-user-name">Admin</span>
+                    <a href="index.html" class="admin-view-site">View Site</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admin Content -->
+    <div class="admin-content">
+        <!-- Admin Sidebar -->
+        <div class="admin-sidebar">
+            <ul class="admin-menu">
+                <li class="admin-menu-item active">
+                    <a href="admin-dashboard.html" class="admin-menu-link">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-portfolio.html" class="admin-menu-link">
+                        <i class="fas fa-film"></i>
+                        <span>Portfolio</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-gallery.html" class="admin-menu-link">
+                        <i class="fas fa-images"></i>
+                        <span>Gallery</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-about.html" class="admin-menu-link">
+                        <i class="fas fa-user"></i>
+                        <span>About</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-contact.html" class="admin-menu-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-sections.html" class="admin-menu-link">
+                        <i class="fas fa-th-large"></i>
+                        <span>Sections</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-hashtags.html" class="admin-menu-link">
+                        <i class="fas fa-hashtag"></i>
+                        <span>Hashtags</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin-settings.html" class="admin-menu-link">
+                        <i class="fas fa-cog"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li class="admin-menu-item">
+                    <a href="admin.html" class="admin-menu-link logout">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Admin Main Content -->
+        <div class="admin-main">
+            <div class="admin-header">
+                <h1 class="admin-title">Dashboard</h1>
+                <div class="admin-actions">
+                    <button class="admin-action-btn">
+                        <i class="fas fa-plus"></i>
+                        <span>New Content</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dashboard Overview -->
+            <div class="dashboard-overview">
+                <div class="dashboard-card">
+                    <div class="dashboard-card-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="dashboard-card-content">
+                        <h3 class="dashboard-card-title">Portfolio Items</h3>
+                        <p class="dashboard-card-value">12</p>
+                    </div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="dashboard-card-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <div class="dashboard-card-content">
+                        <h3 class="dashboard-card-title">Gallery Items</h3>
+                        <p class="dashboard-card-value">24</p>
+                    </div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="dashboard-card-icon">
+                        <i class="fas fa-hashtag"></i>
+                    </div>
+                    <div class="dashboard-card-content">
+                        <h3 class="dashboard-card-title">Hashtags</h3>
+                        <p class="dashboard-card-value">18</p>
+                    </div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="dashboard-card-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="dashboard-card-content">
+                        <h3 class="dashboard-card-title">Messages</h3>
+                        <p class="dashboard-card-value">3</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="admin-section">
+                <h2 class="admin-section-title">Recent Activity</h2>
+                <div class="admin-table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Action</th>
+                                <th>Item</th>
+                                <th>Type</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Added</td>
+                                <td>Brand Campaign 2025</td>
+                                <td>Portfolio</td>
+                                <td>Apr 4, 2025</td>
+                            </tr>
+                            <tr>
+                                <td>Updated</td>
+                                <td>Celebrity Portrait</td>
+                                <td>Gallery</td>
+                                <td>Apr 3, 2025</td>
+                            </tr>
+                            <tr>
+                                <td>Added</td>
+                                <td>#cinematic</td>
+                                <td>Hashtag</td>
+                                <td>Apr 3, 2025</td>
+                            </tr>
+                            <tr>
+                                <td>Deleted</td>
+                                <td>Old Project</td>
+                                <td>Portfolio</td>
+                                <td>Apr 2, 2025</td>
+                            </tr>
+                            <tr>
+                                <td>Updated</td>
+                                <td>About Section</td>
+                                <td>Content</td>
+                                <td>Apr 1, 2025</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="admin-section">
+                <h2 class="admin-section-title">Quick Actions</h2>
+                <div class="quick-actions">
+                    <a href="admin-portfolio.html" class="quick-action-card">
+                        <div class="quick-action-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <h3 class="quick-action-title">Add Portfolio Item</h3>
+                    </a>
+                    <a href="admin-gallery.html" class="quick-action-card">
+                        <div class="quick-action-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <h3 class="quick-action-title">Add Gallery Item</h3>
+                    </a>
+                    <a href="admin-sections.html" class="quick-action-card">
+                        <div class="quick-action-icon">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <h3 class="quick-action-title">Manage Sections</h3>
+                    </a>
+                    <a href="admin-hashtags.html" class="quick-action-card">
+                        <div class="quick-action-icon">
+                            <i class="fas fa-hashtag"></i>
+                        </div>
+                        <h3 class="quick-action-title">Manage Hashtags</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/admin-enhancements.js"></script>
+</body>
+</html>

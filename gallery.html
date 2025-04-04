@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - StoryWork</title>
+    <link rel="stylesheet" href="css/a24-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="img/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">STORYWORK</a>
+            <button class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Gallery Header -->
+    <section class="hero" style="height: 60vh;">
+        <img src="img/gallery/commercial1.jpg" alt="Gallery Hero" class="hero-image">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">PHOTOGRAPHY</h1>
+            <p class="hero-subtitle">A collection of commercial photography and key visuals.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="video-section" style="padding-top: 60px;">
+        <div class="video-categories">
+            <button class="video-category active">All</button>
+            <button class="video-category">Commercial</button>
+            <button class="video-category">Key Visual</button>
+            <button class="video-category">Portrait</button>
+            <button class="video-category">Landscape</button>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section" style="padding-top: 20px;">
+        <div class="gallery-grid">
+            <!-- Gallery Item 1 -->
+            <div class="gallery-item" data-category="Commercial">
+                <img src="img/gallery/commercial1.jpg" alt="Gallery Image 1" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Product Campaign</h3>
+                    <p class="gallery-category">Commercial</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 2 -->
+            <div class="gallery-item" data-category="Commercial">
+                <img src="img/gallery/commercial2.jpg" alt="Gallery Image 2" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Fashion Editorial</h3>
+                    <p class="gallery-category">Commercial</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 3 -->
+            <div class="gallery-item" data-category="Commercial">
+                <img src="img/gallery/commercial3.jpg" alt="Gallery Image 3" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Product Showcase</h3>
+                    <p class="gallery-category">Commercial</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 4 -->
+            <div class="gallery-item" data-category="Key Visual">
+                <img src="img/gallery/keyvisual1.jpg" alt="Gallery Image 4" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Brand Identity</h3>
+                    <p class="gallery-category">Key Visual</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 5 -->
+            <div class="gallery-item" data-category="Key Visual">
+                <img src="img/gallery/keyvisual2.jpg" alt="Gallery Image 5" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Campaign Key Art</h3>
+                    <p class="gallery-category">Key Visual</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 6 -->
+            <div class="gallery-item" data-category="Key Visual">
+                <img src="img/gallery/keyvisual3.jpg" alt="Gallery Image 6" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Advertising Visual</h3>
+                    <p class="gallery-category">Key Visual</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 7 -->
+            <div class="gallery-item" data-category="Portrait">
+                <img src="img/gallery/portrait1.jpg" alt="Gallery Image 7" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Celebrity Portrait</h3>
+                    <p class="gallery-category">Portrait</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 8 -->
+            <div class="gallery-item" data-category="Portrait">
+                <img src="img/gallery/portrait2.jpg" alt="Gallery Image 8" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Artist Profile</h3>
+                    <p class="gallery-category">Portrait</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 9 -->
+            <div class="gallery-item" data-category="Portrait">
+                <img src="img/gallery/portrait3.jpg" alt="Gallery Image 9" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Character Study</h3>
+                    <p class="gallery-category">Portrait</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 10 -->
+            <div class="gallery-item" data-category="Landscape">
+                <img src="img/gallery/landscape1.jpg" alt="Gallery Image 10" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Location Scouting</h3>
+                    <p class="gallery-category">Landscape</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 11 -->
+            <div class="gallery-item" data-category="Landscape">
+                <img src="img/gallery/landscape2.jpg" alt="Gallery Image 11" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Urban Exploration</h3>
+                    <p class="gallery-category">Landscape</p>
+                </div>
+            </div>
+            
+            <!-- Gallery Item 12 -->
+            <div class="gallery-item" data-category="Landscape">
+                <img src="img/gallery/landscape3.jpg" alt="Gallery Image 12" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Natural Setting</h3>
+                    <p class="gallery-category">Landscape</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-content">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <img src="" alt="Gallery Image" class="modal-image">
+            <div class="modal-details" style="padding: 30px;">
+                <h2 class="modal-title"></h2>
+                <p class="modal-category"></p>
+                <p class="modal-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <a href="index.html" class="footer-logo">STORYWORK</a>
+            <ul class="footer-nav">
+                <li class="footer-nav-item"><a href="index.html" class="footer-nav-link">Home</a></li>
+                <li class="footer-nav-item"><a href="portfolio.html" class="footer-nav-link">Portfolio</a></li>
+                <li class="footer-nav-item"><a href="gallery.html" class="footer-nav-link">Gallery</a></li>
+                <li class="footer-nav-item"><a href="about.html" class="footer-nav-link">About</a></li>
+                <li class="footer-nav-item"><a href="contact.html" class="footer-nav-link">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2025 StoryWork. All rights reserved.</div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-vimeo-v"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Navigation Toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Gallery Category Filter
+        const categories = document.querySelectorAll('.video-category');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        
+        categories.forEach(category => {
+            category.addEventListener('click', () => {
+                // Remove active class from all categories
+                categories.forEach(cat => cat.classList.remove('active'));
+                // Add active class to clicked category
+                category.classList.add('active');
+                
+                const filter = category.textContent.trim();
+                
+                galleryItems.forEach(item => {
+                    if (filter === 'All' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Gallery Modal
+        const galleryModal = document.getElementById('galleryModal');
+        const modalClose = galleryModal.querySelector('.modal-close');
+        const modalImage = galleryModal.querySelector('.modal-image');
+        const modalTitle = galleryModal.querySelector('.modal-title');
+        const modalCategory = galleryModal.querySelector('.modal-category');
+        const modalDescription = galleryModal.querySelector('.modal-description');
+        
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                // Get data from the gallery item
+                const imgSrc = item.querySelector('.gallery-image').getAttribute('src');
+                const title = item.querySelector('.gallery-title').textContent;
+                const category = item.querySelector('.gallery-category').textContent;
+                
+                // Set modal content
+                modalImage.setAttribute('src', imgSrc);
+                modalTitle.textContent = title;
+                modalCategory.textContent = category;
+                modalDescription.textContent = 'This is a placeholder description for the gallery image. In a real implementation, this would contain detailed information about the photograph, including the concept, technical details, and context.';
+                
+                // Show modal
+                galleryModal.classList.add('active');
+            });
+        });
+        
+        modalClose.addEventListener('click', () => {
+            galleryModal.classList.remove('active');
+        });
+        
+        // Close modal when clicking outside content
+        window.addEventListener('click', (e) => {
+            if (e.target === galleryModal) {
+                galleryModal.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

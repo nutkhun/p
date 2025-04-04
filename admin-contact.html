@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Contact - StoryWork</title>
+    <link rel="stylesheet" href="css/a24-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="img/favicon.png">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo-container">
+                <a href="index.html" class="logo">STORYWORK</a>
+            </div>
+            <ul>
+                <li><a href="admin-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="admin-portfolio.html"><i class="fas fa-film"></i> Portfolio</a></li>
+                <li><a href="admin-gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="admin-about.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="admin-contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="admin-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+                <li><a href="index.html"><i class="fas fa-eye"></i> View Site</a></li>
+                <li><a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="dashboard-content">
+            <h1>Contact Management</h1>
+            
+            <!-- Edit Contact Information -->
+            <div class="admin-form">
+                <h2>Contact Information</h2>
+                <form id="contactInfoForm">
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" class="form-control" value="Bangkok, Thailand" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="form-control" value="info@storyworkbkk.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="text" id="phone" class="form-control" value="+66 123 456 789" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mapEmbed">Map Embed Code</label>
+                        <textarea id="mapEmbed" class="form-control" rows="4" placeholder="Paste Google Maps embed code here"></textarea>
+                        <p style="font-size: 0.9rem; margin-top: 5px; opacity: 0.7;">Leave blank to use the placeholder map.</p>
+                    </div>
+                    <button type="submit" class="btn">Update Contact Information</button>
+                </form>
+            </div>
+            
+            <!-- Social Media Links -->
+            <div class="admin-form" style="margin-top: 30px;">
+                <h2>Social Media Links</h2>
+                <form id="socialMediaForm">
+                    <div class="form-group">
+                        <label for="instagram">Instagram</label>
+                        <input type="url" id="instagram" class="form-control" value="https://www.instagram.com/" placeholder="https://www.instagram.com/yourusername">
+                    </div>
+                    <div class="form-group">
+                        <label for="facebook">Facebook</label>
+                        <input type="url" id="facebook" class="form-control" value="https://www.facebook.com/" placeholder="https://www.facebook.com/yourpage">
+                    </div>
+                    <div class="form-group">
+                        <label for="twitter">Twitter</label>
+                        <input type="url" id="twitter" class="form-control" value="https://twitter.com/" placeholder="https://twitter.com/yourusername">
+                    </div>
+                    <div class="form-group">
+                        <label for="vimeo">Vimeo</label>
+                        <input type="url" id="vimeo" class="form-control" value="https://vimeo.com/" placeholder="https://vimeo.com/yourusername">
+                    </div>
+                    <div class="form-group">
+                        <label for="youtube">YouTube</label>
+                        <input type="url" id="youtube" class="form-control" value="https://www.youtube.com/" placeholder="https://www.youtube.com/yourchannel">
+                    </div>
+                    <button type="submit" class="btn">Update Social Media Links</button>
+                </form>
+            </div>
+            
+            <!-- Messages -->
+            <div class="admin-list" style="margin-top: 30px;">
+                <h2>Messages</h2>
+                <div class="admin-table">
+                    <div class="admin-table-header">
+                        <div class="admin-table-cell">Date</div>
+                        <div class="admin-table-cell">Name</div>
+                        <div class="admin-table-cell">Email</div>
+                        <div class="admin-table-cell">Subject</div>
+                        <div class="admin-table-cell">Actions</div>
+                    </div>
+                    <!-- Message 1 -->
+                    <div class="admin-table-row">
+                        <div class="admin-table-cell">Apr 4, 2025</div>
+                        <div class="admin-table-cell">John Smith</div>
+                        <div class="admin-table-cell">john@example.com</div>
+                        <div class="admin-table-cell">Collaboration Inquiry</div>
+                        <div class="admin-table-cell">
+                            <button class="btn-icon view-btn message-toggle" data-message="1"><i class="fas fa-eye"></i></button>
+                            <button class="btn-icon delete-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                    <div class="message-content" id="message-1">
+                        <p><strong>From:</strong> John Smith (john@example.com)</p>
+                        <p><strong>Message:</strong> Hello, I'm interested in collaborating on an upcoming project for a major brand. Would love to discuss your availability and rates. Please contact me at your earliest convenience.</p>
+                    </div>
+                    <!-- Message 2 -->
+                    <div class="admin-table-row">
+                        <div class="admin-table-cell">Apr 3, 2025</div>
+                        <div class="admin-table-cell">Jane Doe</div>
+                        <div class="admin-table-cell">jane@example.com</div>
+                        <div class="admin-table-cell">Photography Services</div>
+                        <div class="admin-table-cell">
+                            <button class="btn-icon view-btn message-toggle" data-message="2"><i class="fas fa-eye"></i></button>
+                            <button class="btn-icon delete-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                    <div class="message-content" id="message-2">
+                        <p><strong>From:</strong> Jane Doe (jane@example.com)</p>
+                        <p><strong>Message:</strong> I'm looking for a photographer for our company's annual report. Your commercial photography style would be perfect for what we need. Can you provide a quote for a one-day shoot?</p>
+                    </div>
+                    <!-- Message 3 -->
+                    <div class="admin-table-row">
+                        <div class="admin-table-cell">Apr 2, 2025</div>
+                        <div class="admin-table-cell">Alex Johnson</div>
+                        <div class="admin-table-cell">alex@example.com</div>
+                        <div class="admin-table-cell">Music Video Direction</div>
+                        <div class="admin-table-cell">
+                            <button class="btn-icon view-btn message-toggle" data-message="3"><i class="fas fa-eye"></i></button>
+                            <button class="btn-icon delete-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                    <div class="message-content" id="message-3">
+                        <p><strong>From:</strong> Alex Johnson (alex@example.com)</p>
+                        <p><strong>Message:</strong> I'm an independent artist looking for a director for my upcoming music video. I love your visual style and storytelling approach. My budget is limited but I'm flexible with scheduling. Would you be interested in discussing this project?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Authentication Check
+        document.addEventListener('DOMContentLoaded', () => {
+            const isAuthenticated = localStorage.getItem('adminAuthenticated');
+            
+            if (!isAuthenticated || isAuthenticated !== 'true') {
+                window.location.href = 'admin.html';
+            }
+        });
+        
+        // Logout Function
+        document.getElementById('logoutBtn').addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            localStorage.removeItem('adminAuthenticated');
+            window.location.href = 'admin.html';
+        });
+        
+        // Contact Info Form Submission (Demo)
+        const contactInfoForm = document.getElementById('contactInfoForm');
+        
+        contactInfoForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // In a real implementation, this would send the form data to a server
+            alert('This is a demo - in a real implementation, your contact information would be updated in the database.');
+        });
+        
+        // Social Media Form Submission (Demo)
+        const socialMediaForm = document.getElementById('socialMediaForm');
+        
+        socialMediaForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // In a real implementation, this would send the form data to a server
+            alert('This is a demo - in a real implementation, your social media links would be updated in the database.');
+        });
+        
+        // Message Toggle
+        const messageToggles = document.querySelectorAll('.message-toggle');
+        
+        messageToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const messageId = toggle.getAttribute('data-message');
+                const messageContent = document.getElementById(`message-${messageId}`);
+                
+                if (messageContent.style.display === 'block') {
+                    messageContent.style.display = 'none';
+                } else {
+                    // Hide all message contents
+                    document.querySelectorAll('.message-content').forEach(content => {
+                        content.style.display = 'none';
+                    });
+                    
+                    // Show selected message content
+                    messageContent.style.display = 'block';
+                }
+            });
+        });
+        
+        // Delete Button (Demo)
+        const deleteButtons = document.querySelectorAll('.delete-btn');
+        
+        deleteButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                if (confirm('Are you sure you want to delete this message?')) {
+                    alert('This is a demo - in a real implementation, this message would be deleted from the database.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
